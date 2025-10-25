@@ -53,7 +53,7 @@ make gui_final
 🖥️ Opens the GUI to visualize the final layout after routing and GDS generation.
 --------------------------------------------------------------------------------------------------
 ### 🗂️ ORFS Directory Structure and File Formats
-
+```
 OpenROAD-flow-scripts/
 ├── docker/          → Docker-based installation scripts
 ├── docs/            → Documentation for OpenROAD and flow scripts
@@ -68,6 +68,7 @@ OpenROAD-flow-scripts/
 ├── tools/           → Required tools for running the flow
 ├── etc/             → Dependency installers and helper scripts
 ├── setup_env.sh     → Environment setup script for flow execution
+```
 ### 🎯 Outcome
 
 - Successfully installed and executed OpenROAD on Ubuntu.
