@@ -51,7 +51,9 @@ This executes the complete RTL-to-GDSII flow using the built-in example designs.
 make gui_final
 ```
 🖥️ Opens the GUI to visualize the final layout after routing and GDS generation.
-🗂️ ORFS Directory Structure and File Formats
+--------------------------------------------------------------------------------------------------
+### 🗂️ ORFS Directory Structure and File Formats
+
 OpenROAD-flow-scripts/
 ├── docker/          → Docker-based installation scripts
 ├── docs/            → Documentation for OpenROAD and flow scripts
